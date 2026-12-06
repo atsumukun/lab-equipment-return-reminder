@@ -47,6 +47,13 @@ A desktop station monitors one laboratory equipment kit. An Arduino Uno R3 reads
 
 Open `CpeDD.kicad_pro` in KiCad. Keep `CpeDD.kicad_sch`, `CpeDD.kicad_pcb`, `sym-lib-table`, `fp-lib-table` and the `FSR-400/` folder together. The library tables use project-relative paths. Include the Arduino sketch in its `EquipmentReturnReminder/` folder.
 
+## Simulate in TinkerCad
+First, open or copy this link to simulate: https://www.tinkercad.com/things/kV0RfjJg9JM/editel?returnTo=%2Fdashboard&sharecode=QjZRHw6yM_gpyncR8Jd-Urf0wpc_RDYTVOSd404OBC0&fbclid=IwY2xjawWB4B5leHRuA2FlbQIxMQBwZG9mA3NydGMGYXBwX2lkATAAAR_NzzKKYz1shBS8CQwltGgUp5TQdC04bBPkgzNUte9riMY1W7N9Gces8Mpqww_aem_QaTIm2KlOemsuIM4Kufv3g 
+
+- Once the TinkerCad is open, click the **Start Simulation**. Set the force sensor to 5 Newtons. Next, click **Code** and then **Serial Monitor** at the bottom of the screen. Type "**C**" in the Serial Monitor to simulate the device's performance. (Exact 5.09 N is **PRESENT**, 5.09 above and lower is **ABSENT/WAITING**, and wait for 10 seconds to test the **OVERDUE** status, which is indicated by a buzzer sound). You can then simulate the performance of the device and observe how it responds to different conditions.
+
+This completes the simulation process and allows you to test the device's intended functions and indicators.
+
 ## Known limitations and verification
 
 - **Sensor calibration.** The current sketch recognizes the kit when its ADC reading exactly matches the saved reference for 250 ms. Small variations in load or placement can make a physically present kit register as absent.
