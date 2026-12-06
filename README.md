@@ -2,11 +2,17 @@
 
 A desktop station monitors one laboratory equipment kit. An Arduino Uno R3 reads an FSR-400 force sensor beneath the kit, shows its status on a 16×2 LCD, and sounds a brief alert after five seconds of continuous absence.
 
-**Course** · CpEDD  
+**Course** · Computer Engineering Drafting and Design (CpEDD)  
 **Hardware design** · KiCad 10.0  
-**Team and contributions** · [Pa add nalang dito teh yung mga contribution nila]  
-Carlo- designed the printed circuit board (PCB) and simulated the equipment return reminder. 
-**Design revision** · [Enter the revision shared by the schematic, PCB and fabrication exports.]
+
+## Team and contributions : THE DEBUGGERS   
+| Member's Name  | Personal Contributions  |
+|---|---|
+| 1. Alexa S. De Lumen - Team Leader | Planned the proposed project design and prepared the written documentation, including the problem statement, user notes (role-play), requirements, proposed solution ideas and selection, key calculations, test results, improvements, and limitations. Generated the final Bill of Materials (BOM) and footprints, finalized all technical drawings (context diagram, block diagram, and flowchart) using draw.io and the schematic using KiCad, completed the presentation materials and submission files, and monitored the team's weekly progress. |
+| 2. John Carlo S. Lisay - Member #1 | Designed the schematic and printed circuit board (PCB) using KiCad, simulated the equipment return reminder using TinkerCad, revised the design from the schematic to the PCB layout, and finalized the components to be used and footprints. |
+| 3. Alyza Mae P. Llanera - Member #2 | Drafted the initial flowchart and finalized the estimated cost of the proposed project. |
+| 4. Marineth S. De Castro - Member #3 | Drafted the initial block diagram and reviewed the initial estimated cost of the proposed project. |
+| 5. Mary Franz A. Arevalo - Member #4 | Drafted the initial context diagram and prepared the hand-drawn schematic diagram. |
 
 ## How it works
 
@@ -47,3 +53,5 @@ Open `CpeDD.kicad_pro` in KiCad. Keep `CpeDD.kicad_sch`, `CpeDD.kicad_pcb`, `sym
 - **Divider value.** The component list gives R5 as **10 kΩ**. The sketch's wiring comment gives **1 kΩ**. Record the resistance used in the prototype and calibrate with that resistor installed.
 - **Power interruption.** Calibration survives a restart. The absence timer starts fresh after the sensor is checked again.
 - **Evidence for the release.** Add dated ERC and DRC reports, simulation or breadboard results, and Gerber/drill inspection evidence from the revision being submitted.
+
+**The Team's Note:** The final write-up (editable and pdf files), BOM in excel and pdf file including the footprints, and presentation tool is attached in **CpEDD_TeamDebuggers_ReturnReminder** folder.
